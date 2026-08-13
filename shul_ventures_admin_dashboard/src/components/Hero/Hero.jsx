@@ -1,9 +1,9 @@
-import Image from "./../../assets/image.jpg";
+
 
 function Hero(){
     return(
         <>
-           <img src={Image} alt="This is hero image"/>
+           <img src="" alt="This is hero image"/>
         </>
     )
 }
